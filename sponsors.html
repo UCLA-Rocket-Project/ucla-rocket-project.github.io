@@ -26,7 +26,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600;1,700&family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -38,17 +38,16 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
 </head>
 
-<body>
+<body class="dark-page">
 
   <!-- ======= Header ======= -->
   <header id="header" class="header d-flex align-items-center">
     <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center">
-        <img src="assets/img/logo.png" alt="Rocket Project Logo">
+        <img src="assets/img/full-logo-white.png" alt="Rocket Project Logo">
       </a>
 
       <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
@@ -57,18 +56,14 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="photos.html">Photos</a></li>
-          <li class="dropdown"><a href="projects.html"><span>Projects</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+          <li class="dropdown"><a href="#"><span>Projects</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
             <ul>
-              <li><a href="rise.html">RISE</a></li>
+              <li><a href="rise.html">E1RK</a></li>
               <li><a href="prometheus.html">Prometheus</a></li>
               <li><a href="ares.html">Ares</a></li>
             </ul>
           </li>
-          <li><a href="outreach.html">Outreach</a></li>
-          <li><a href="members.html">New Members</a></li>
           <li><a href="sponsors.html" class="active">Sponsors</a></li>
-          <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav><!-- .navbar -->
 
@@ -77,429 +72,450 @@
 
   <main id="main">
 
-    <!-- ======= Breadcrumbs ======= -->
-    <div class="breadcrumbs d-flex align-items-center" style="background-image: url('assets/img/hero-carousel/hero-carousel-1.jpg');">
-      <div class="container position-relative d-flex flex-column align-items-center" data-aos="fade">
-
-        <h2>Sponsors</h2>
-        <ol>
-          <li><a href="index.html">Home</a></li>
-          <li>Sponsors</li>
-        </ol>
-
+    <!-- ======= Hero Section ======= -->
+    <section class="rp-hero" style="background-image: url('assets/img/hero-carousel/hero-carousel-1.jpg');">
+      <div class="container" data-aos="fade-up">
+        <div class="rp-hero-breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <span>Sponsors</span>
+        </div>
+        <h1>Sponsors</h1>
+        <p class="rp-hero-subtitle">A huge thank you to the industry leaders, organizations, and partners who make student-built rocketry at UCLA possible.</p>
       </div>
-    </div><!-- End Breadcrumbs -->
+    </section><!-- End Hero Section -->
 
-    <!-- ======= Our Projects Section ======= -->
-    <section id="projects" class="projects">
+    <!-- ======= Sponsors Grid Section ======= -->
+    <section id="sponsors" class="rp-section">
       <div class="container" data-aos="fade-up">
 
-        <div class="section-header">
-          <h2>A Big Thank You To Our Sponsors!</h2>
-        </div>
+        <div class="portfolio-isotope" data-portfolio-filter="*" data-portfolio-layout="fitRows" data-portfolio-sort="original-order">
 
-        <div class="portfolio-isotope" data-portfolio-filter="*" data-portfolio-layout="masonry" data-portfolio-sort="original-order">
-
-          <ul class="portfolio-flters" data-aos="fade-up" data-aos-delay="100">
+          <ul class="portfolio-flters rp-filters" data-aos="fade-up" data-aos-delay="100">
             <li data-filter="*" class="filter-active">All</li>
             <li data-filter=".filter-current">Current</li>
             <li data-filter=".filter-past">Past</li>
-          </ul><!-- End Projects Filters -->
+          </ul><!-- End Sponsors Filters -->
 
-          <div class="row gy-4 portfolio-container" data-aos="fade-up" data-aos-delay="200">
- 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.valworx.com/" title="Valworx site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/Valworx.jpg" class="img-fluid" alt="Valworx Logo">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Valworx</p>
-                  </div>
-                </a>
-              </div>
-            </div> <!-- End Projects Item -->
+          <div class="row g-4 portfolio-container" data-aos="fade-up" data-aos-delay="200">
 
-            <!-- Existing sponsors... -->
+            <!-- Current Sponsors -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.northropgrumman.com/" title="Northrop Grumman site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/northrop_grumman_title.png" alt="Northrop Grumman Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Northrop Grumman</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.rocket.com/" title="Aerojet Rocketdyne site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/aerojet_rocketdyne_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Aerojet Rocketdyne</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.ansys.com/" title="Ansys site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/ansys_title.png" alt="Ansys Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Ansys</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.boeing.com/" title="Boeing site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/boeing_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Boeing</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.3ds.com/" title="Dassault Systèmes site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/dassault.png" alt="Dassault Syst&egrave;mes Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Dassault Syst&egrave;mes</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.northropgrumman.com/" title="Northrop Grumman site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/northrop_grumman_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Northrop Grumman</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.boeing.com/" title="Boeing site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/boeing_title.png" alt="Boeing Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Boeing</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://astroaluminum.com/" title="Astro site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/astro_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Astro Aluminum Treating</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://varda.com/" title="Varda site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/varda_title.png" alt="Varda Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Varda</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.ebad.com/" title="Ensign-Bickford site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/ebad_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Ensign-Bickford Aerospace & Defense</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.vastspace.com/" title="Vast site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/Vast-Logo-New.png" alt="Vast Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Vast</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.airtech.com/" title="Airtech site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/airtech_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Airtech</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.rocket.com/" title="Aerojet Rocketdyne site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/aerojet_rocketdyne_title.png" alt="Aerojet Rocketdyne Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Aerojet Rocketdyne</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.titanfittings.com/" title="Titan Fittings site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/titan_fittings_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Titan Fittings</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.anduril.com/" title="Anduril site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/anduril.png" alt="Anduril Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Anduril</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.ni.com/en-us.html" title="National Instruments site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/national_instruments_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>National Instruments</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://synnax.io/" title="Synnax site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/synnax-logo.webp" alt="Synnax Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Synnax</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.3m.com/" title="3M site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/3m_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>3M</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.bcmsensor.com/" title="BCM Sensor site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/BCM-Sensor-Logo.png" alt="BCM Sensor Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">BCM Sensor</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.swagelok.com/" title="Swagelock site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/swagelock_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Swagelock</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.kyowa-ei.com/" title="Kyowa site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/Kyowa.png" alt="Kyowa Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Kyowa</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.atlasfibre.com/" title="Atlas Fibre site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/atlas_fibre_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Atlas Fibre</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.valworx.com/" title="Valworx site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/Valworx.jpg" alt="Valworx Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Valworx</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://marotta.com/" title="Marotta site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/marotta_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Marotta</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.monsterenergy.com/" title="Monster Energy site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/Logo_Monster_Energy.webp" alt="Monster Energy Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Monster Energy</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.solidworks.com/" title="Solidworks site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/solidworks_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Solidworks</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.insta360.com/" title="Insta360 site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/Insta360_logo_(transparent).svg.webp" alt="Insta360 Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Insta360</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.siemens.com/global/en.html" title="Siemens site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/siemens_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Siemens</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://secoseals.com/" title="SECO SEALS site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/seco_title.png" alt="SECO SEALS Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">SECO SEALS</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.ansys.com/" title="Ansys site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/ansys_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Ansys</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://friendsofamateurrocketry.org/" title="Friends of Amateur Rocketry site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/friends_title.jpg" alt="Friends of Amateur Rocketry Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Friends of Amateur Rocketry</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://varda.com/" title="Varda site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/varda_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Varda</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.rrs.org/" title="RRS site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/rrs_title.png" alt="Reaction Research Society Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Reaction Research Society</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.aquaenvironmentinc.com/index.html" title="Aqua Environment site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/ae_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Aqua Environment</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://grafana.com/" title="Grafana site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/grafana_title.png" alt="Grafana Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">Grafana</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.graphitestore.com/" title="Graphite Store site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/graphite_store_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Graphite Store</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://usac.ucla.edu/" title="USAC site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/undergrad_title.png" alt="USAC Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">USAC</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.afrl.af.mil/" title="Air Force site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/airforce_title.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Air Force Research Lab</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-current">
+              <a href="https://www.ucla.edu/" title="UCLA site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/ucla_title.jpg" alt="UCLA Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Current</span>
+                  <p class="rp-sponsor-name">UCLA</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://secoseals.com/" title="SECO SEALS site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/seco_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>SECO SEALS</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <!-- Past Sponsors -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://astroaluminum.com/" title="Astro site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/astro_title.png" alt="Astro Aluminum Treating Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Astro Aluminum Treating</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://grafana.com/" title="Grafana site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/grafana_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Grafana</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.ebad.com/" title="Ensign-Bickford site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/ebad_title.png" alt="Ensign-Bickford Aerospace &amp; Defense Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Ensign-Bickford Aerospace &amp; Defense</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.rrs.org/" title="RRS site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/rrs_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Reaction Research Society</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.airtech.com/" title="Airtech site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/airtech_title.png" alt="Airtech Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Airtech</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://friendsofamateurrocketry.org/" title="Friends of Amateur Rocketry site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/friends_title.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Friends of Amateur Rocketry</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.titanfittings.com/" title="Titan Fittings site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/titan_fittings_title.png" alt="Titan Fittings Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Titan Fittings</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.eaa.org/eaa" title="EAA site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/eaa_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Experimental Aircraft Association</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.ni.com/en-us.html" title="National Instruments site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/national_instruments_title.png" alt="National Instruments Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">National Instruments</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-past">
-              <div class="portfolio-content h-100">
-                <a href="https://usac.ucla.edu/" title="USAC site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/undergrad_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Past</h4>
-                    <p>USAC</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.3m.com/" title="3M site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/3m_title.png" alt="3M Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">3M</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.ucla.edu/" title="UCLA site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/ucla_title.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>UCLA</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.swagelok.com/" title="Swagelok site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/swagelock_title.png" alt="Swagelok Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Swagelok</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://axiommaterials.com/" title="Axiom Materials site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/axiom_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Axiom Materials</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.atlasfibre.com/" title="Atlas Fibre site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/atlas_fibre_title.png" alt="Atlas Fibre Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Atlas Fibre</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.epsilon3.io/" title="Epsilon3 site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/epsilon3_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Epsilon3</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://marotta.com/" title="Marotta site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/marotta_title.png" alt="Marotta Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Marotta</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.lcmaterials.com/" title="Lincoln Composite Materials site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/lincoln_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Lincoln Composite Materials</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.solidworks.com/" title="SolidWorks site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/solidworks_title.png" alt="SolidWorks Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">SolidWorks</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-current">
-              <div class="portfolio-content h-100">
-                <a href="https://www.kenesto.com/" title="Kenesto site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/kenesto_title.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Current</h4>
-                    <p>Kenesto Corporation</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.siemens.com/global/en.html" title="Siemens site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/siemens_title.png" alt="Siemens Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Siemens</p>
+                </div>
+              </a>
+            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-past">
-              <div class="portfolio-content h-100">
-                <a href="https://www.hgsind.com/" title="HGSI site" class="details-link" target="_blank" rel="noopener">
-                  <img src="assets/img/sponsors/hgsi_title.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Past</h4>
-                    <p>Harold G. Schaevitz Industries LLC</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.aquaenvironmentinc.com/index.html" title="Aqua Environment site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/ae_title.png" alt="Aqua Environment Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Aqua Environment</p>
+                </div>
+              </a>
+            </div>
 
-          </div><!-- End Projects Container -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.graphitestore.com/" title="Graphite Store site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/graphite_store_title.png" alt="Graphite Store Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Graphite Store</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.afrl.af.mil/" title="Air Force Research Lab site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/airforce_title.jpg" alt="Air Force Research Lab Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Air Force Research Lab</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.eaa.org/eaa" title="EAA site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/eaa_title.png" alt="Experimental Aircraft Association Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Experimental Aircraft Association</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://axiommaterials.com/" title="Axiom Materials site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/axiom_title.png" alt="Axiom Materials Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Axiom Materials</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.epsilon3.io/" title="Epsilon3 site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/epsilon3_title.png" alt="Epsilon3 Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Epsilon3</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.lcmaterials.com/" title="Lincoln Composite Materials site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/lincoln_title.png" alt="Lincoln Composite Materials Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Lincoln Composite Materials</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.kenesto.com/" title="Kenesto site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/kenesto_title.png" alt="Kenesto Corporation Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Kenesto Corporation</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-past">
+              <a href="https://www.hgsind.com/" title="HGSI site" class="rp-sponsor-card" target="_blank" rel="noopener">
+                <img src="assets/img/sponsors/hgsi_title.jpg" alt="Harold G. Schaevitz Industries LLC Logo">
+                <div class="rp-sponsor-overlay">
+                  <span class="rp-sponsor-status">Past</span>
+                  <p class="rp-sponsor-name">Harold G. Schaevitz Industries LLC</p>
+                </div>
+              </a>
+            </div>
+
+          </div><!-- End Sponsors Container -->
 
         </div>
 
       </div>
-    </section><!-- End Our Projects Section -->
+    </section><!-- End Sponsors Grid Section -->
+
+    <!-- ======= CTA Band ======= -->
+    <section class="rp-cta-band">
+      <div class="container" data-aos="fade-up">
+        <h2>Partner With Us</h2>
+        <p>Interested in supporting student-built aerospace engineering at UCLA? Reach out to our team.</p>
+        <a href="mailto:rocketproject@ucla.edu" class="feature-btn">Email Us</a>
+      </div>
+    </section>
 
   </main><!-- End #main -->
 
@@ -510,9 +526,8 @@
         <div class="copyright">
           &copy; <strong><span>Rocket Project at UCLA</span></strong>. All Rights Reserved
         </div>
-        <div class="credits">
-          Developed by <a href="https://www.philipdo.dev/">Philip Do</a> & Vinh Nguyen
-        </div>
+        <a href="https://www.instagram.com/uclarocketproject/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/rocket-project-at-ucla" target="_blank" rel="noopener" class="footer-social" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
       </div>
     </div>
   </footer>

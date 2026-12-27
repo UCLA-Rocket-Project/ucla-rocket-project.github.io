@@ -26,7 +26,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600;1,700&family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -38,26 +38,16 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: UpConstruction
-  * Updated: Mar 10 2023 with Bootstrap v5.2.3
-  * Template URL: https://bootstrapmade.com/upconstruction-bootstrap-construction-website-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
-<body>
+<body class="dark-page">
 
   <!-- ======= Header ======= -->
   <header id="header" class="header d-flex align-items-center">
     <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <img src="assets/img/logo.png" alt="Rocket Project Logo">
-        <!-- <h1>Rocket Project<span>.</span></h1> -->
+        <img src="assets/img/full-logo-white.png" alt="Rocket Project Logo">
       </a>
 
       <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
@@ -66,18 +56,14 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="photos.html">Photos</a></li>
-          <li class="dropdown"><a href="projects.html" class="active"><span>Projects</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+          <li class="dropdown"><a href="#" class="active"><span>Projects</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
             <ul>
-              <li><a href="rise.html">RISE</a></li>
+              <li><a href="rise.html">E1RK</a></li>
               <li><a href="prometheus.html">Prometheus</a></li>
-              <li><a href="ares.html">Ares</a></li>
+              <li><a href="ares.html" class="active">Ares</a></li>
             </ul>
           </li>
-          <li><a href="outreach.html">Outreach</a></li>
-          <li><a href="members.html">New Members</a></li>
           <li><a href="sponsors.html">Sponsors</a></li>
-          <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav><!-- .navbar -->
 
@@ -86,117 +72,164 @@
 
   <main id="main">
 
-    <!-- ======= Breadcrumbs ======= -->
-    <div class="breadcrumbs d-flex align-items-center" style="background-image: url('assets/img/hero-carousel/hero-carousel-1.jpg');">
-      <div class="container position-relative d-flex flex-column align-items-center" data-aos="fade">
-
-        <h2>Ares</h2>
-        <ol>
-          <li><a href="projects.html">Projects</a></li>
-          <li>Ares</li>
-        </ol>
-
-      </div>
-    </div><!-- End Breadcrumbs -->
-
-    <!-- ======= Alt Services Section 2 ======= -->
-    <section id="alt-services-2" class="alt-services section-bg">
+    <!-- ======= Hero Section ======= -->
+    <section class="rp-hero" style="background-image: url('assets/img/hero-carousel/arestai.jpg');">
       <div class="container" data-aos="fade-up">
+        <div class="rp-hero-breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <span>Ares</span>
+        </div>
+        <h1>Ares Flagship</h1>
+        <p class="rp-hero-subtitle">Our flagship liquid bi-propellant rocket team using Ethanol and LOX &mdash; pushing the limits of collegiate propulsion with record-breaking flights and in-house hardware.</p>
+      </div>
+    </section><!-- End Hero Section -->
 
-        <div class="row justify-content-around gy-4">
-          <div class="col-lg-5 d-flex flex-column justify-content-center">
-            <h3>Project Overview</h3>
-            <p>Ares is our flagship liquid bi-propellant rocket team. The goal of the project is to cultivate experienced rocket engineers through the design, build, and test of a liquid bi-propellant rocket to 30,000 feet.</p>
+    <!-- ======= Stats Band ======= -->
+    <section class="rp-stats">
+      <div class="container" data-aos="fade-up">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="rp-stat-item">
+              <div class="rp-stat-value">50+</div>
+              <p class="rp-stat-label">Static Fires</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="rp-stat-item">
+              <div class="rp-stat-value">9</div>
+              <p class="rp-stat-label">Liquid Launches</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="rp-stat-item">
+              <div class="rp-stat-value">22,500</div>
+              <p class="rp-stat-label">Record Altitude (ft)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- End Stats Band -->
 
-            <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="100">
-              <i class="bi bi-bullseye flex-shrink-0"></i>
+    <!-- ======= Project Overview ======= -->
+    <section class="rp-section">
+      <div class="container" data-aos="fade-up">
+        <div class="row gy-5 align-items-center">
+          <div class="col-lg-5">
+            <span class="rp-eyebrow">Project Overview</span>
+            <h2 class="rp-heading">Built In-House</h2>
+            <p class="rp-lead mb-4">Ares is our flagship liquid bi-propellant rocket team. The goal of the project is to cultivate experienced rocket engineers through the design, build, and test of a liquid bi-propellant rocket to 30,000 feet.</p>
+
+            <div class="rp-info-row">
+              <i class="bi bi-bullseye"></i>
               <div>
-                <h4><a href="" class="stretched-link">Goal</a></h4>
-                <p>Our launch vehicle's architecture allows the project to be based around an attainable 1-year deliverable at incredibly low cost for a liquid system. Beyond this, everything within reason is built in-house to maximize educational value.</p>
+                <h4>Goal</h4>
+                <p>Our launch vehicle's architecture enables an attainable 1-year deliverable at remarkably low cost for a liquid system. Beyond this, everything within reason is built in-house to maximize educational value.</p>
               </div>
-            </div><!-- End Icon Box -->
-
-            <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="200">
-              <i class="bi bi-star flex-shrink-0"></i>
+            </div>
+            <div class="rp-info-row">
+              <i class="bi bi-star"></i>
               <div>
-                <h4><a href="" class="stretched-link">Ambition</a></h4>
-                <p>We aim to reach higher altitudes with each year and design iteration, staying at the forefront of collegiate rocketry!</p>
+                <h4>Ambition</h4>
+                <p>We aim to reach higher altitudes with each year and design iteration, staying at the forefront of collegiate rocketry.</p>
               </div>
             </div>
           </div>
 
-          <div class="col-lg-6 img-bg" style="background-image: url(assets/img/ares/team.jpg);" data-aos="zoom-in" data-aos-delay="100"></div>
+          <div class="col-lg-6 offset-lg-1">
+            <div class="rp-media-frame rp-aspect-4-3">
+              <img src="assets/img/ares/team.jpg" alt="Project Ares Team">
+            </div>
+          </div>
         </div>
       </div>
-    </section><!-- End Alt Services Section 2 -->
+    </section><!-- End Project Overview -->
 
-    <section id="alt-services" class="alt-services">
+    <!-- ======= Photo Pair 1 ======= -->
+    <section class="rp-section-alt rp-section-tight">
       <div class="container" data-aos="fade-up">
-        <div class="row justify-content-around gy-1">
-          <div class="col-lg-6">
-            <img src="assets/img/ares/hotfire.jpg" class="img-fluid" alt="">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="rp-media-frame rp-aspect-16-9">
+              <img src="assets/img/ares/hotfire.jpg" alt="Ares liquid engine hot fire">
+            </div>
           </div>
-          <!-- <div class="col-lg-1 col-md-6" data-aos="zoom-in" data-aos-delay="100"></div> -->
           <div class="col-lg-5">
-            <img src="assets/img/ares/launch.jpg" class="img-fluid" alt="">
+            <div class="rp-media-frame rp-aspect-4-3 h-100">
+              <img src="assets/img/ares/launch.jpg" alt="Ares liquid rocket launch">
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======= Alt Services Section ======= -->
-    <section id="alt-services" class="alt-services">
+    <!-- ======= Outcomes ======= -->
+    <section class="rp-section">
       <div class="container" data-aos="fade-up">
-
-        <div class="row justify-content-around gy-4">
-          <div class="col-lg-6 img-bg" style="background-image: url(assets/img/ares/targeting.jpg);" data-aos="zoom-in" data-aos-delay="100"></div>
-
-          <div class="col-lg-5 d-flex flex-column justify-content-center">
-            <h3>Outcomes</h3>
-            <p>In its first 7 years, Project Ares has launched 6 liquid powered rockets and conducted over 25 liquid static fires.</p>
-
-            <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="100">
-              <i class="bi bi-award flex-shrink-0"></i>
-              <div>
-                <h4><a href="" class="stretched-link">Achievements</a></h4>
-                <p>UCLA now holds the record for the highest student-built liquid bi-propellant rocket flown. Our rocket <em>Tranquility</em>, launched in April 2019, lost telemetry connection at about 14,600 feet while traveling at a speed of Mach 1.3. Our rocket <em>Ambition</em>, launched in May 2021, beat our own record and successfully launched and recovered to an altitude of 19,000 feet. Most recently, our rocket <em>Phoenix</em>, launched in March 2023, surpassed <em>Ambition</em> and set a new collegiate record of 22,500 feet!</p>
-              </div>
-            </div><!-- End Icon Box -->
-
-            <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="200">
-              <i class="bi bi-trophy flex-shrink-0"></i>
-              <div>
-                <h4><a href="" class="stretched-link">Merits</a></h4>
-                <p>For 7 years running, UCLA has been the only school to launch a rocket at the FAR-Mars liquid rocket competition. We are also a winner in the FAR Dollar-Per-Foot competition as of March 2023.</p>
-              </div>
-            </div><!-- End Icon Box -->
+        <div class="row gy-5 align-items-center">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="rp-media-frame rp-aspect-4-3">
+              <img src="assets/img/ares/targeting.jpg" alt="Ares rocket on the launch pad">
+            </div>
           </div>
-        </div>
 
-      </div>
-    </section><!-- End Alt Services Section -->
+          <div class="col-lg-5 offset-lg-1 order-1 order-lg-2">
+            <span class="rp-eyebrow">Flight Heritage</span>
+            <h2 class="rp-heading">Outcomes</h2>
+            <p class="rp-lead mb-4">In its first 7 years, Project Ares launched 6 liquid-powered rockets and conducted over 25 liquid static fires &mdash; and continues to set the pace for collegiate liquid rocketry.</p>
 
-    <section id="alt-services" class="alt-services">
-      <div class="container" data-aos="fade-up">
-        <div class="row justify-content-around gy-2">
-          <div class="col-lg-6">
-            <img src="assets/img/ares/blowtorch.png" class="img-fluid" alt="">
-          </div>
-          <!-- <div class="col-lg-1 col-md-6" data-aos="zoom-in" data-aos-delay="100"></div> -->
-          <div class="col-lg-6">
-            <img src="assets/img/ares/team2.jpg" class="img-fluid" alt="">
+            <div class="rp-info-row">
+              <i class="bi bi-award"></i>
+              <div>
+                <h4>Achievements</h4>
+                <p>UCLA holds the record for the highest student-built liquid bi-propellant rocket flown. <em>Tranquility</em> (April 2019) reached Mach 1.3 and ~14,600 ft before losing telemetry. <em>Ambition</em> (May 2021) broke that record with a full launch and recovery to 19,000 ft. Most recently, <em>Phoenix</em> (March 2023) set a new collegiate record of 22,500 ft.</p>
+              </div>
+            </div>
+            <div class="rp-info-row">
+              <i class="bi bi-trophy"></i>
+              <div>
+                <h4>Merits</h4>
+                <p>For 7 years running, UCLA has been the only school to launch a rocket at the FAR-Mars liquid rocket competition. We are also a winner of the FAR Dollar-Per-Foot competition as of March 2023.</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </section>
-    
+    </section><!-- End Outcomes -->
 
-    <section id="alt-services" class="alt-services">
+    <!-- ======= Photo Pair 2 & Feature Graphic ======= -->
+    <section class="rp-section-alt rp-section-tight">
       <div class="container" data-aos="fade-up">
-        <div class="row justify-content-around gy-2">
+        <div class="row g-4 mb-4">
+          <div class="col-lg-6">
+            <div class="rp-media-frame rp-aspect-4-3">
+              <img src="assets/img/ares/blowtorch.png" alt="Ares static fire plume">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="rp-media-frame rp-aspect-4-3">
+              <img src="assets/img/ares/team2.jpg" alt="Ares crew in the desert">
+            </div>
+          </div>
+        </div>
+        <div class="row justify-content-center mt-5">
           <div class="col-lg-8">
-            <img src="assets/img/ares/club_ad.png" class="img-fluid" alt="">
+            <div class="rp-poster-frame">
+              <img src="assets/img/ares/club_ad.png" alt="Project Ares poster">
+            </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= CTA Band ======= -->
+    <section class="rp-cta-band">
+      <div class="container" data-aos="fade-up">
+        <h2>Explore Next Program</h2>
+        <p>See how first-year and transfer students build their foundation before joining Ares.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="prometheus.html" class="feature-btn">Prometheus Hybrid</a>
+          <a href="rise.html" class="rp-btn-ghost">E1RK (RISE)</a>
         </div>
       </div>
     </section>
@@ -205,18 +238,15 @@
 
   <!-- ======= Footer ======= -->
   <footer id="footer" class="footer">
-
     <div class="footer-legal text-center position-relative">
       <div class="container">
         <div class="copyright">
           &copy; <strong><span>Rocket Project at UCLA</span></strong>. All Rights Reserved
         </div>
-        <div class="credits">
-          Developed by <a href="https://www.philipdo.dev/">Philip Do</a> & Vinh Nguyen
-        </div>
+        <a href="https://www.instagram.com/uclarocketproject/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/rocket-project-at-ucla" target="_blank" rel="noopener" class="footer-social" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
       </div>
     </div>
-
   </footer>
   <!-- End Footer -->
 

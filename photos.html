@@ -26,7 +26,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600;1,700&family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -38,26 +38,16 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: UpConstruction
-  * Updated: Mar 10 2023 with Bootstrap v5.2.3
-  * Template URL: https://bootstrapmade.com/upconstruction-bootstrap-construction-website-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
-<body>
+<body class="dark-page">
 
   <!-- ======= Header ======= -->
   <header id="header" class="header d-flex align-items-center">
     <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <img src="assets/img/logo.png" alt="Rocket Project Logo">
-        <!-- <h1>Rocket Project<span>.</span></h1> -->
+        <img src="assets/img/full-logo-white.png" alt="Rocket Project Logo">
       </a>
 
       <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
@@ -66,18 +56,14 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="photos.html" class="active">Photos</a></li>
-          <li class="dropdown"><a href="projects.html"><span>Projects</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+          <li class="dropdown"><a href="#"><span>Projects</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
             <ul>
-              <li><a href="rise.html">RISE</a></li>
+              <li><a href="rise.html">E1RK</a></li>
               <li><a href="prometheus.html">Prometheus</a></li>
               <li><a href="ares.html">Ares</a></li>
             </ul>
           </li>
-          <li><a href="outreach.html">Outreach</a></li>
-          <li><a href="members.html">New Members</a></li>
           <li><a href="sponsors.html">Sponsors</a></li>
-          <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav><!-- .navbar -->
 
@@ -86,383 +72,306 @@
 
   <main id="main">
 
-    <!-- ======= Breadcrumbs ======= -->
-    <div class="breadcrumbs d-flex align-items-center" style="background-image: url('assets/img/hero-carousel/hero-carousel-1.jpg');">
-      <div class="container position-relative d-flex flex-column align-items-center" data-aos="fade">
-
-        <h2>Photos</h2>
-        <ol>
-          <li><a href="index.html">Home</a></li>
-          <li>Photos</li>
-        </ol>
-
+    <!-- ======= Hero Section ======= -->
+    <section class="rp-hero" style="background-image: url('assets/img/hero-carousel/hero-carousel-2.jpg');">
+      <div class="container" data-aos="fade-up">
+        <div class="rp-hero-breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <span>Photos</span>
+        </div>
+        <h1>Photos</h1>
+        <p class="rp-hero-subtitle">Highlights from our static fires, launch campaigns, student cohorts, and outreach events.</p>
       </div>
-    </div><!-- End Breadcrumbs -->
+    </section><!-- End Hero Section -->
 
-    <!-- ======= Our Projects Section ======= -->
-    <section id="projects" class="projects">
+    <!-- ======= Gallery Section ======= -->
+    <section id="photos" class="rp-section">
       <div class="container" data-aos="fade-up">
 
         <div class="portfolio-isotope" data-portfolio-filter="*" data-portfolio-layout="masonry" data-portfolio-sort="original-order">
 
-          <ul class="portfolio-flters" data-aos="fade-up" data-aos-delay="100">
+          <ul class="portfolio-flters rp-filters" data-aos="fade-up" data-aos-delay="100">
             <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-rise">RISE</li>
+            <li data-filter=".filter-rise">E1RK / RISE</li>
             <li data-filter=".filter-prometheus">Prometheus</li>
             <li data-filter=".filter-ares">Ares</li>
             <li data-filter=".filter-outreach">Outreach</li>
             <li data-filter=".filter-other">Other</li>
-          </ul><!-- End Projects Filters -->
+          </ul><!-- End Gallery Filters -->
 
-          <div class="row gy-4 portfolio-container" data-aos="fade-up" data-aos-delay="200">
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-ares">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/ares/ares-6.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/ares/ares-6.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Ares</h4>
-                    <p>Testing trip to the Reaction Research Society's Mojave Test Ares; February 2020.</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+          <div class="row g-4 portfolio-container" data-aos="fade-up" data-aos-delay="200">
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-ares">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/ares/ares-5.png" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/ares/ares-5.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Ares</h4>
-                    <p>Project Ares hot fire; February 2020</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/ares/ares-6.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/ares/ares-6.jpg" alt="Testing trip to RRS Mojave Test Area">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Ares</span>
+                  <p class="rp-photo-caption">Testing trip to the Reaction Research Society's Mojave Test Area; February 2020.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-ares">
+              <a href="assets/img/photos/ares/ares-5.png" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/ares/ares-5.png" alt="Project Ares hot fire">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Ares</span>
+                  <p class="rp-photo-caption">Project Ares hot fire; February 2020.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-other">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/other/other-5.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/other/other-5.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Other</h4>
-                    <p>Recovery test rocket "Gerald" launch; February 22, 2020.</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/other/other-5.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/other/other-5.jpg" alt="Recovery test rocket Gerald launch">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Other</span>
+                  <p class="rp-photo-caption">Recovery test rocket "Gerald" launch; February 22, 2020.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-rise">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/rise/rise-2.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/rise/rise-2.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>RISE</h4>
-                    <p>RISE 2019 Class</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/rise/rise-2.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/rise/rise-2.jpg" alt="RISE 2019 Class">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">RISE</span>
+                  <p class="rp-photo-caption">RISE 2019 Class.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-13.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-13.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>Prometheus test launch "Salinger"; Spring 2019</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-13.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-13.jpg" alt="Prometheus test launch Salinger">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">Prometheus test launch "Salinger"; Spring 2019.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-ares">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/ares/ares-4.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/ares/ares-4.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Ares</h4>
-                    <p>"Tranquility" flying in Spring 2019; UCLA's 3rd liquid rocket</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/ares/ares-4.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/ares/ares-4.jpg" alt="Tranquility flying in Spring 2019">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Ares</span>
+                  <p class="rp-photo-caption">"Tranquility" flying in Spring 2019; UCLA's 3rd liquid rocket.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-12.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-12.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2nd Place 2018 IREC team comprised of new members (Project Prometheus' inaugural year)</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-12.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-12.jpg" alt="2nd Place 2018 IREC team">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2nd Place 2018 IREC team comprised of new members (Project Prometheus' inaugural year).</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-rise">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/rise/rise-1.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/rise/rise-1.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>RISE</h4>
-                    <p>A new member student group launching the first volley of RISE rockets; winter 2018</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/rise/rise-1.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/rise/rise-1.jpg" alt="First volley of RISE rockets">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">RISE</span>
+                  <p class="rp-photo-caption">A new member student group launching the first volley of RISE rockets; Winter 2018.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-outreach">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/outreach/outreach-1.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/outreach/outreach-1.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Outreach</h4>
-                    <p>One of our first community Outreach events at Scott Ave Elementary School</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/outreach/outreach-1.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/outreach/outreach-1.jpg" alt="Outreach event at Scott Ave Elementary School">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Outreach</span>
+                  <p class="rp-photo-caption">One of our first community outreach events at Scott Ave Elementary School.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-ares">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/ares/ares-3.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/ares/ares-3.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Ares</h4>
-                    <p>Liftoff of our first liquid powered rocket; Mar 10, 2018</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/ares/ares-3.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/ares/ares-3.jpg" alt="Liftoff of first liquid rocket">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Ares</span>
+                  <p class="rp-photo-caption">Liftoff of our first liquid-powered rocket; March 10, 2018.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-ares">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/ares/ares-2.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/ares/ares-2.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Ares</h4>
-                    <p>First liquid static fire of propulsion system to be used in flight; Feb 10, 2018</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/ares/ares-2.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/ares/ares-2.jpg" alt="First liquid static fire of flight propulsion system">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Ares</span>
+                  <p class="rp-photo-caption">First liquid static fire of propulsion system to be used in flight; Feb 10, 2018.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-ares">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/ares/ares-1.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/ares/ares-1.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Ares</h4>
-                    <p>First liquid static fire; Sep 16, 2017</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/ares/ares-1.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/ares/ares-1.jpg" alt="First liquid static fire">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Ares</span>
+                  <p class="rp-photo-caption">First liquid static fire; Sep 16, 2017.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-11.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-11.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2016-2017 rocket "Hydra"</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-11.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-11.jpg" alt="2016-2017 rocket Hydra">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2016&ndash;2017 rocket "Hydra".</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-10.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-10.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2015-2016 rocket "Cerberus" utilizing a hybrid core and solid boosters</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-10.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-10.jpg" alt="2015-2016 rocket Cerberus">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2015&ndash;2016 rocket "Cerberus" utilizing a hybrid core and solid boosters.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-other">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/other/other-4.png" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/other/other-4.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Other</h4>
-                    <p>Rocket Project logo circa 2015</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/other/other-4.png" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/other/other-4.png" alt="Rocket Project logo circa 2015">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Other</span>
+                  <p class="rp-photo-caption">Rocket Project logo circa 2015.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-9.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-9.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2014-2015 year culminating in launch of "Volans Ursus"</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-9.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-9.jpg" alt="Launch of Volans Ursus">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2014&ndash;2015 year culminating in launch of "Volans Ursus".</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-8.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-8.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>Liftoff of TyrannoSOAR</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <!-- <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-7.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-7.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2014 IREC rocket "TyrannoSOAR"</p>
-                  </div>
-                </a>
-              </div>
-            </div>End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-8.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-8.jpg" alt="Liftoff of TyrannoSOAR">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">Liftoff of TyrannoSOAR.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-6.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-6.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2013 IREC rocket: 3rd attempted flight with a custom hybrid system</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-6.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-6.jpg" alt="2013 IREC rocket">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2013 IREC rocket: 3rd attempted flight with a custom hybrid system.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-5.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-5.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2012 IREC rocket: 2nd attempted flight with a custom hybrid system</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <!-- <div class="col-lg-4 col-md-6 portfolio-item filter-other">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/other/other-3.png" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/other/other-3.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>Rocket Project logo circa 2012</p>
-                  </div>
-                </a>
-              </div>
-            </div>End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-5.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-5.jpg" alt="2012 IREC rocket">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2012 IREC rocket: 2nd attempted flight with a custom hybrid system.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-4.png" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-4.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2011-2012 static fire of the third custom hybrid iteration (HyPE 1B2)</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-4.png" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-4.png" alt="2011-2012 static fire of HyPE 1B2">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2011&ndash;2012 static fire of the third custom hybrid iteration (HyPE 1B2).</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-3.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-3.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2011 IREC rocket: 1st attempted flight with a custom hybrid system</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-3.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-3.jpg" alt="2011 IREC rocket">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2011 IREC rocket: 1st attempted flight with a custom hybrid system.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-other">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/other/other-2.png" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/other/other-2.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Other</h4>
-                    <p>HyPE logo circa 2011</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/other/other-2.png" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/other/other-2.png" alt="HyPE logo circa 2011">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Other</span>
+                  <p class="rp-photo-caption">HyPE logo circa 2011.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-other">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/other/other-1.jpg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/other/other-1.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Other</h4>
-                    <p>UCLA MAE catalog showcasing 2010 IREC launch</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/other/other-1.jpg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/other/other-1.jpg" alt="UCLA MAE catalog showcasing 2010 IREC launch">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Other</span>
+                  <p class="rp-photo-caption">UCLA MAE catalog showcasing 2010 IREC launch.</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos//prometheus/prometheus-2.jpeg" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-2.jpeg" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2009-2010: IREC Rocket (flown to 10,700 ft)</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-2.jpeg" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-2.jpeg" alt="2009-2010 IREC Rocket">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2009&ndash;2010: IREC Rocket (flown to 10,700 ft).</p>
+                </div>
+              </a>
+            </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item filter-prometheus">
-              <div class="portfolio-content h-100">
-                <a href="assets/img/photos/prometheus/prometheus-1.png" data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link">
-                  <img src="assets/img/photos/prometheus/prometheus-1.png" class="img-fluid" alt="">
-                  <div class="portfolio-info">
-                    <h4>Prometheus</h4>
-                    <p>2007-2008: 1st place rocket at IREC</p>
-                  </div>
-                </a>
-              </div>
-            </div><!-- End Projects Item -->
+              <a href="assets/img/photos/prometheus/prometheus-1.png" data-gallery="rp-gallery" class="glightbox rp-photo-card">
+                <img src="assets/img/photos/prometheus/prometheus-1.png" alt="2007-2008 1st place rocket at IREC">
+                <div class="rp-photo-overlay">
+                  <span class="rp-photo-tag">Prometheus</span>
+                  <p class="rp-photo-caption">2007&ndash;2008: 1st place rocket at IREC.</p>
+                </div>
+              </a>
+            </div>
 
-          </div><!-- End Projects Container -->
+          </div><!-- End Gallery Container -->
 
         </div>
 
       </div>
-    </section><!-- End Our Projects Section -->
+    </section><!-- End Gallery Section -->
 
   </main><!-- End #main -->
 
   <!-- ======= Footer ======= -->
   <footer id="footer" class="footer">
-
     <div class="footer-legal text-center position-relative">
       <div class="container">
         <div class="copyright">
           &copy; <strong><span>Rocket Project at UCLA</span></strong>. All Rights Reserved
         </div>
-        <div class="credits">
-          Developed by <a href="https://www.philipdo.dev/">Philip Do</a> & Vinh Nguyen
-        </div>
+        <a href="https://www.instagram.com/uclarocketproject/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/rocket-project-at-ucla" target="_blank" rel="noopener" class="footer-social" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
       </div>
     </div>
-
   </footer>
   <!-- End Footer -->
 
